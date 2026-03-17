@@ -1,0 +1,35 @@
+rule "Motion detected turn on light"
+when
+  Item Motion changed to ON
+then
+  ZigbeeLight.sendCommand(ON)
+end
+
+rule "Motion stopped turn off light"
+when
+  Item Motion changed to OFF
+then
+  ZigbeeLight.sendCommand(OFF)
+end
+
+rule "Temperature sync to thermostat"
+when
+  Item Temperature changed
+then
+  Thermostat.postUpdate(Temperature.state)
+end
+
+rule "Light state publish to MQTT"
+when
+  Item ZigbeeLight changed
+then
+  val actions = getActions("mqtt","mqtt:broker:mosquitto")
+  actions.publishMQTT("home/zigbee/light", ZigbeeLight.state.toString)
+end
+
+rule "Switch controls light"
+when
+  Item ZigbeeSwitch changed
+then
+  ZigbeeLight.sendCommand(ZigbeeSwitch.state)
+end

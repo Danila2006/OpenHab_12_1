@@ -1,0 +1,17 @@
+Thing http:url:zigbeeLight "Zigbee Light" [
+ baseURL="http://127.0.0.1:5000/light"
+] {
+ Channels:
+   Type switch : power [
+     stateExtension="/state",
+     commandExtension="/set"
+   ]
+}
+
+Thing http:url:zigbeeSwitch "Zigbee Switch" [
+ baseURL="http://127.0.0.1:5000/switch"
+]
+
+Thing http:url:zigbeeThermostat "Zigbee Thermostat" [
+ baseURL="http://127.0.0.1:5000/thermostat"
+]

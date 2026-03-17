@@ -1,0 +1,28 @@
+Bridge mqtt:broker:mosquitto "Mosquitto Broker" [
+  host="127.0.0.1",
+  port=1883,
+  secure=false
+] {
+
+ Thing topic tempSensor "Temperature Sensor" {
+   Channels:
+     Type number : temperature [
+       stateTopic="home/sensor/temp"
+     ]
+ }
+
+ Thing topic humiditySensor "Humidity Sensor" {
+   Channels:
+     Type number : humidity [
+       stateTopic="home/sensor/humidity"
+     ]
+ }
+
+ Thing topic motionSensor "Motion Sensor" {
+   Channels:
+     Type switch : motion [
+       stateTopic="home/sensor/motion"
+     ]
+ }
+
+}

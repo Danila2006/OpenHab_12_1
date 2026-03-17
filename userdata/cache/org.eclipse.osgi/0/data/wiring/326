@@ -1,0 +1,16 @@
+osgi.wiring.package; (&(osgi.wiring.package=com.zsmartsystems.zigbee)(&(version>=1.4.0)(!(version>=2.0.0))))
+316; version=1.4.16
+osgi.wiring.package; (osgi.wiring.package=org.openhab.binding.zigbee.handler)
+324; version=5.1.0
+osgi.wiring.package; (osgi.wiring.package=org.openhab.core.io.console.extensions)
+177; version=5.1.0
+osgi.wiring.package; (&(osgi.wiring.package=com.zsmartsystems.zigbee.zdo.field)(&(version>=1.4.0)(!(version>=2.0.0))))
+316; version=1.4.16
+osgi.wiring.package; (osgi.wiring.package=org.openhab.core.thing)
+223; version=5.1.0
+osgi.wiring.package; (osgi.wiring.package=org.openhab.core.io.console)
+177; version=5.1.0
+osgi.wiring.package; (&(osgi.wiring.package=com.zsmartsystems.zigbee.console)(&(version>=1.4.0)(!(version>=2.0.0))))
+317; version=1.4.16
+osgi.wiring.package; (osgi.wiring.package=org.openhab.core.thing.binding)
+223; version=5.1.0

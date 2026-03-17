@@ -1,0 +1,28 @@
+2026-03-17 16:23:29.033 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Temperature' changed from NULL to 29 (source: org.openhab.core.thing$mqtt:topic:mosquitto:tempSensor:temperature)
+2026-03-17 16:23:29.137 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Thermostat' changed from NULL to 29 (source: org.openhab.core.automation.module.script)
+2026-03-17 16:23:36.825 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Humidity' changed from NULL to 35 (source: org.openhab.core.thing$mqtt:topic:mosquitto:humiditySensor:humidity)
+2026-03-17 16:23:48.758 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Motion' changed from NULL to ON (source: org.openhab.core.thing$mqtt:topic:mosquitto:motionSensor:motion)
+2026-03-17 16:23:48.760 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'ZigbeeLight' received command ON (source: org.openhab.core.automation.module.script)
+2026-03-17 16:23:48.761 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'ZigbeeLight' changed from NULL to ON (source: org.openhab.core.autoupdate)
+2026-03-17 16:23:52.792 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'Motion' changed from ON to OFF (source: org.openhab.core.thing$mqtt:topic:mosquitto:motionSensor:motion)
+2026-03-17 16:23:52.794 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'ZigbeeLight' received command OFF (source: org.openhab.core.automation.module.script)
+2026-03-17 16:23:52.795 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'ZigbeeLight' changed from ON to OFF (source: org.openhab.core.autoupdate)
+2026-03-17 16:24:21.344 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'ZigbeeLight' received command ON (source: org.openhab.core.io.rest)
+2026-03-17 16:24:21.346 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'ZigbeeLight' changed from OFF to ON (source: org.openhab.core.autoupdate)
+2026-03-17 16:24:33.187 [INFO ] [openhab.event.ItemCommandEvent      ] - Item 'ZigbeeLight' received command OFF (source: org.openhab.core.io.rest)
+2026-03-17 16:24:33.188 [INFO ] [openhab.event.ItemStateChangedEvent ] - Item 'ZigbeeLight' changed from ON to OFF (source: org.openhab.core.autoupdate)
+2026-03-17 16:47:56.619 [INFO ] [ab.event.ThingStatusInfoChangedEvent] - Thing 'mqtt:broker:mosquitto' changed from ONLINE to OFFLINE (COMMUNICATION_ERROR): Server closed connection without DISCONNECT.
+2026-03-17 16:47:57.633 [INFO ] [ab.event.ThingStatusInfoChangedEvent] - Thing 'mqtt:topic:mosquitto:humiditySensor' changed from ONLINE to OFFLINE (BRIDGE_OFFLINE)
+2026-03-17 16:47:57.634 [INFO ] [ab.event.ThingStatusInfoChangedEvent] - Thing 'mqtt:topic:mosquitto:tempSensor' changed from ONLINE to OFFLINE (BRIDGE_OFFLINE)
+2026-03-17 16:47:57.634 [INFO ] [ab.event.ThingStatusInfoChangedEvent] - Thing 'mqtt:topic:mosquitto:motionSensor' changed from ONLINE to OFFLINE (BRIDGE_OFFLINE)
+2026-03-17 16:47:57.635 [INFO ] [ab.event.ThingStatusInfoChangedEvent] - Thing 'mqtt:topic:mosquitto:tempSensor' changed from OFFLINE (BRIDGE_OFFLINE) to ONLINE
+2026-03-17 16:47:57.635 [INFO ] [ab.event.ThingStatusInfoChangedEvent] - Thing 'mqtt:topic:mosquitto:motionSensor' changed from OFFLINE (BRIDGE_OFFLINE) to ONLINE
+2026-03-17 16:47:57.635 [INFO ] [ab.event.ThingStatusInfoChangedEvent] - Thing 'mqtt:topic:mosquitto:humiditySensor' changed from OFFLINE (BRIDGE_OFFLINE) to ONLINE
+2026-03-17 16:48:06.621 [INFO ] [ab.event.ThingStatusInfoChangedEvent] - Thing 'mqtt:broker:mosquitto' changed from OFFLINE (COMMUNICATION_ERROR): Server closed connection without DISCONNECT. to OFFLINE
+2026-03-17 16:48:06.621 [INFO ] [ab.event.ThingStatusInfoChangedEvent] - Thing 'mqtt:topic:mosquitto:tempSensor' changed from ONLINE to OFFLINE (BRIDGE_OFFLINE)
+2026-03-17 16:48:06.621 [INFO ] [ab.event.ThingStatusInfoChangedEvent] - Thing 'mqtt:topic:mosquitto:motionSensor' changed from ONLINE to OFFLINE (BRIDGE_OFFLINE)
+2026-03-17 16:48:06.622 [INFO ] [ab.event.ThingStatusInfoChangedEvent] - Thing 'mqtt:topic:mosquitto:humiditySensor' changed from ONLINE to OFFLINE (BRIDGE_OFFLINE)
+2026-03-17 16:48:06.660 [INFO ] [ab.event.ThingStatusInfoChangedEvent] - Thing 'mqtt:broker:mosquitto' changed from OFFLINE to ONLINE
+2026-03-17 16:48:06.660 [INFO ] [ab.event.ThingStatusInfoChangedEvent] - Thing 'mqtt:topic:mosquitto:motionSensor' changed from OFFLINE (BRIDGE_OFFLINE) to ONLINE
+2026-03-17 16:48:06.661 [INFO ] [ab.event.ThingStatusInfoChangedEvent] - Thing 'mqtt:topic:mosquitto:tempSensor' changed from OFFLINE (BRIDGE_OFFLINE) to ONLINE
+2026-03-17 16:48:06.661 [INFO ] [ab.event.ThingStatusInfoChangedEvent] - Thing 'mqtt:topic:mosquitto:humiditySensor' changed from OFFLINE (BRIDGE_OFFLINE) to ONLINE

@@ -1,0 +1,14 @@
+sitemap home label="Smart Home"
+{
+  Frame label="MQTT Sensors" {
+    Text item=Temperature
+    Text item=Humidity
+    Switch item=Motion
+  }
+
+  Frame label="Zigbee Devices" {
+    Switch item=ZigbeeLight
+    Switch item=ZigbeeSwitch
+    Setpoint item=Thermostat
+  }
+}

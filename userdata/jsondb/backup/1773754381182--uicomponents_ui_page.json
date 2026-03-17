@@ -1,0 +1,152 @@
+{
+  "overview": {
+    "class": "org.openhab.core.ui.components.RootUIComponent",
+    "value": {
+      "uid": "overview",
+      "tags": [],
+      "props": {
+        "parameters": [],
+        "parameterGroups": []
+      },
+      "timestamp": "Dec 23, 2025, 11:00:42 AM",
+      "component": "oh-layout-page",
+      "config": {
+        "label": "Overview"
+      },
+      "slots": {
+        "default": []
+      }
+    }
+  },
+  "page_1b1af04074": {
+    "class": "org.openhab.core.ui.components.RootUIComponent",
+    "value": {
+      "uid": "page_1b1af04074",
+      "tags": [],
+      "props": {
+        "parameters": [],
+        "parameterGroups": []
+      },
+      "timestamp": "Mar 17, 2026, 2:33:00 PM",
+      "component": "oh-layout-page",
+      "config": {
+        "label": "Домашня панель"
+      },
+      "slots": {
+        "canvas": [],
+        "default": [
+          {
+            "component": "oh-block",
+            "slots": {
+              "default": [
+                {
+                  "component": "oh-grid-row",
+                  "slots": {
+                    "default": [
+                      {
+                        "component": "oh-grid-col",
+                        "slots": {
+                          "default": [
+                            {
+                              "component": "oh-toggle-card",
+                              "config": {
+                                "item": "ZigbeeLight",
+                                "title": "Світло"
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "component": "oh-grid-col",
+                        "slots": {
+                          "default": [
+                            {
+                              "component": "oh-toggle-card",
+                              "config": {
+                                "item": "ZigbeeSwitch",
+                                "title": "Вимикач"
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "component": "oh-grid-col",
+                        "slots": {
+                          "default": [
+                            {
+                              "component": "oh-toggle-card",
+                              "config": {
+                                "item": "Motion",
+                                "title": "Датчик руху"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                },
+                {
+                  "component": "oh-grid-row",
+                  "slots": {
+                    "default": [
+                      {
+                        "component": "oh-grid-col",
+                        "slots": {
+                          "default": [
+                            {
+                              "component": "oh-value-card",
+                              "config": {
+                                "item": "Temperature",
+                                "title": "Температура",
+                                "unit": "°C"
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "component": "oh-grid-col",
+                        "slots": {
+                          "default": [
+                            {
+                              "component": "oh-value-card",
+                              "config": {
+                                "item": "Humidity",
+                                "title": "Вологість",
+                                "unit": "%"
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "component": "oh-grid-col",
+                        "slots": {
+                          "default": [
+                            {
+                              "component": "oh-value-card",
+                              "config": {
+                                "item": "Thermostat",
+                                "title": "Термостат",
+                                "unit": "°C"
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "grid": [],
+        "masonry": []
+      }
+    }
+  }
+}

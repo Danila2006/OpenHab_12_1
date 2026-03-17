@@ -1,0 +1,40 @@
+{
+  "Humidity -\u003e mqtt:topic:mosquitto:humiditySensor:humidity": {
+    "class": "org.openhab.core.thing.link.ItemChannelLink",
+    "value": {
+      "channelUID": {
+        "segments": [
+          "mqtt",
+          "topic",
+          "mosquitto",
+          "humiditySensor",
+          "humidity"
+        ],
+        "uid": "mqtt:topic:mosquitto:humiditySensor:humidity"
+      },
+      "configuration": {
+        "properties": {}
+      },
+      "itemName": "Humidity"
+    }
+  },
+  "Temperature -\u003e mqtt:topic:mosquitto:tempSensor:temperature": {
+    "class": "org.openhab.core.thing.link.ItemChannelLink",
+    "value": {
+      "channelUID": {
+        "segments": [
+          "mqtt",
+          "topic",
+          "mosquitto",
+          "tempSensor",
+          "temperature"
+        ],
+        "uid": "mqtt:topic:mosquitto:tempSensor:temperature"
+      },
+      "configuration": {
+        "properties": {}
+      },
+      "itemName": "Temperature"
+    }
+  }
+}

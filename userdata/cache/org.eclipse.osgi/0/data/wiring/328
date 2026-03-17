@@ -1,0 +1,10 @@
+osgi.wiring.package; (osgi.wiring.package=org.openhab.binding.zigbee.console)
+326; version=5.1.0
+osgi.wiring.package; (&(osgi.wiring.package=com.zsmartsystems.zigbee.console.telegesis)(&(version>=1.4.0)(!(version>=2.0.0))))
+319; version=1.4.16
+osgi.wiring.package; (osgi.wiring.package=org.openhab.binding.zigbee.telegesis)
+333; version=5.1.0
+osgi.wiring.package; (osgi.wiring.package=org.openhab.core.thing)
+223; version=5.1.0
+osgi.wiring.package; (&(osgi.wiring.package=com.zsmartsystems.zigbee.console)(&(version>=1.4.0)(!(version>=2.0.0))))
+317; version=1.4.16

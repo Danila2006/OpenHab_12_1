@@ -1,0 +1,21 @@
+{
+  "Temperature -\u003e mqtt:topic:mosquitto:tempSensor:temperature": {
+    "class": "org.openhab.core.thing.link.ItemChannelLink",
+    "value": {
+      "channelUID": {
+        "segments": [
+          "mqtt",
+          "topic",
+          "mosquitto",
+          "tempSensor",
+          "temperature"
+        ],
+        "uid": "mqtt:topic:mosquitto:tempSensor:temperature"
+      },
+      "configuration": {
+        "properties": {}
+      },
+      "itemName": "Temperature"
+    }
+  }
+}

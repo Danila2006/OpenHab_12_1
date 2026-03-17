@@ -1,0 +1,8 @@
+Number Temperature "Temperature [%.1f °C]"
+Number Humidity "Humidity [%.1f %%]"
+Switch Motion "Motion"
+
+Switch ZigbeeLight "Light"
+Switch ZigbeeSwitch "Switch"
+
+Number Thermostat "Thermostat [%.1f °C]"

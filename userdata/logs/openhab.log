@@ -1,0 +1,27 @@
+2026-03-17 16:21:39.433 [INFO ] [org.openhab.core.Activator          ] - Starting openHAB 5.1.0 (Release Build)
+2026-03-17 16:21:39.680 [INFO ] [.core.internal.i18n.I18nProviderImpl] - Time zone set to 'Europe/Warsaw'.
+2026-03-17 16:21:39.681 [INFO ] [.core.internal.i18n.I18nProviderImpl] - Locale set to 'ru_150'.
+2026-03-17 16:21:41.394 [WARN ] [org.openhab.core.net.NetUtil        ] - Found multiple local interfaces - ignoring 26.157.255.32
+2026-03-17 16:21:41.396 [WARN ] [org.openhab.core.net.NetUtil        ] - Found multiple local interfaces - ignoring 192.168.158.64
+2026-03-17 16:21:49.550 [INFO ] [el.core.internal.ModelRepositoryImpl] - Loading DSL model 'devices.items'
+2026-03-17 16:21:49.813 [INFO ] [el.core.internal.ModelRepositoryImpl] - Loading DSL model 'influxdb.persist'
+2026-03-17 16:21:49.966 [INFO ] [el.core.internal.ModelRepositoryImpl] - Loading DSL model 'home.sitemap'
+2026-03-17 16:21:50.098 [INFO ] [el.core.internal.ModelRepositoryImpl] - Loading DSL model 'zigbee.things'
+2026-03-17 16:21:50.120 [INFO ] [el.core.internal.ModelRepositoryImpl] - Loading DSL model 'mqtt.things'
+2026-03-17 16:21:51.362 [WARN ] [ity.CommunityMarketplaceAddonService] - Unable to retrieve marketplace add-ons: java.lang.IllegalStateException: Expected a string but was BEGIN_OBJECT at line 1 column 18821 path $.topic_list.topics[1].tags[0]
+See https://github.com/google/gson/blob/main/Troubleshooting.md#unexpected-json-structure
+2026-03-17 16:21:52.227 [INFO ] [.core.model.lsp.internal.ModelServer] - Started Language Server Protocol (LSP) service on port 5007
+2026-03-17 16:21:52.323 [INFO ] [el.core.internal.ModelRepositoryImpl] - Loading DSL model 'bridge.rules'
+2026-03-17 16:21:56.002 [WARN ] [ty.util.ssl.SslContextFactory.config] - Trusting all certificates configured for Client@697a346f[provider=null,keyStore=null,trustStore=null]
+2026-03-17 16:21:56.002 [WARN ] [ty.util.ssl.SslContextFactory.config] - No Client EndPointIdentificationAlgorithm configured for Client@697a346f[provider=null,keyStore=null,trustStore=null]
+2026-03-17 16:21:56.275 [INFO ] [.transport.mqtt.MqttBrokerConnection] - Starting MQTT broker connection to '127.0.0.1' with clientid f3ced89f-7735-49ad-90d7-5fef2348ae03
+2026-03-17 16:21:56.829 [INFO ] [io.openhabcloud.internal.CloudClient] - Connected to the openHAB Cloud service (UUID = 79...e2, base URL = http://localhost:8080)
+2026-03-17 16:21:59.958 [INFO ] [e.automation.internal.RuleEngineImpl] - Rule engine started.
+2026-03-17 16:23:42.645 [WARN ] [ab.binding.mqtt.generic.ChannelState] - Command 'ON\' from channel 'mqtt:topic:mosquitto:motionSensor:motion' not supported by type 'OnOffValue': No enum constant org.openhab.core.library.types.OnOffType.ON\
+2026-03-17 16:23:44.853 [WARN ] [ab.binding.mqtt.generic.ChannelState] - Command 'ON\' from channel 'mqtt:topic:mosquitto:motionSensor:motion' not supported by type 'OnOffValue': No enum constant org.openhab.core.library.types.OnOffType.ON\
+2026-03-17 16:47:57.862 [WARN ] [io.openhabcloud.internal.CloudClient] - Socket.IO disconnected: ping timeout
+2026-03-17 16:47:57.863 [INFO ] [io.openhabcloud.internal.CloudClient] - Disconnected from the openHAB Cloud service (UUID = 79...e2, base URL = http://localhost:8080)
+2026-03-17 16:48:06.620 [INFO ] [.reconnect.PeriodicReconnectStrategy] - Try to restore connection to '127.0.0.1'. Next attempt in 60000ms
+2026-03-17 16:48:06.647 [INFO ] [.transport.mqtt.MqttBrokerConnection] - Starting MQTT broker connection to '127.0.0.1' with clientid f3ced89f-7735-49ad-90d7-5fef2348ae03
+2026-03-17 16:49:40.657 [INFO ] [io.openhabcloud.internal.CloudClient] - Shutting down openHAB Cloud service connection
+2026-03-17 16:49:41.089 [INFO ] [basic.internal.servlet.WebAppServlet] - Stopped Basic UI
